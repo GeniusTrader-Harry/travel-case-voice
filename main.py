@@ -1,3 +1,3 @@
 from pathlib import Path
-line = "On the way out, your shampoo had its own bag. On the way back, I was it."
+line = "You can stop squeezing the bottle. The rest of your shampoo is in my lining."
 Path("/output/entry.txt").write_text(line, encoding="utf-8")
